@@ -1,0 +1,4 @@
+Model,Test R2,Test MAE,5-fold CV R2
+XGBoost,0.815,7.61,0.783
+Random Forest,0.804,7.57,0.784
+Linear Regression,0.684,11.77,0.636
